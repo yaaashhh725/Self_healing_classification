@@ -1,0 +1,9 @@
+2025-10-03 10:53:21,352 - [INFO] - Successfully loaded model from ./fine_tuned_model
+2025-10-03 10:53:39,955 - [INFO] - --- Entering Inference Node ---
+2025-10-03 10:53:41,440 - [INFO] - Initial prediction: 'Negative' with confidence: 69.99%
+2025-10-03 10:53:41,470 - [INFO] - --- Performing Confidence Check ---
+2025-10-03 10:53:41,470 - [INFO] - Confidence is low. Triggering fallback with LLM.
+2025-10-03 10:53:41,471 - [INFO] - --- Entering Zero-Shot LLM Node ---
+2025-10-03 10:53:42,501 - [INFO] - LLM suggested: Negative
+2025-10-03 10:53:42,502 - [INFO] - --- Entering User Choice Node ---
+2025-10-03 10:56:32,612 - [INFO] - User chose 'Negative' as the final label.
