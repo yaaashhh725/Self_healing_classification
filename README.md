@@ -63,20 +63,26 @@ Graph image: see `image.png` (below) — this is a static snapshot of the workfl
 uv sync
 ```
 
-1. Set your Google API key (PowerShell)
+2. Set your Google API key through terminal
 
 ```powershell
 $env:GOOGLE_API_KEY = "YOUR_API_KEY"
 ```
 
-1. Optional: add PEFT if you plan to load the LoRA adapter directly
+Or Create a `.env` file and add the key
+
+```
+GOOGLE_API_KEY = "YOUR_API_KEY"
+```
+
+3. Optional: add PEFT if you plan to load the LoRA adapter directly
 
 ```powershell
 uv add peft
 uv sync
 ```
 
-1. Run the app
+4. Run the app
 
 ```powershell
 uv run python .\main.py

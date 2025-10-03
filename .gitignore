@@ -9,3 +9,5 @@ wheels/
 # Virtual environments
 .venv
 finetuned_sentiment-20251003T043016Z-1-001.zip
+.env
+.gitignore
